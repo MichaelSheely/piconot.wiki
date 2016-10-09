@@ -42,3 +42,16 @@ We like allowing function calls were the subroutines of a function are more than
 We like trees, with curly braces.
 
 GoUntil, same implementation but syntax hides the check at each step.
+
+---
+
+Sample Code
+```
+faceN { #hand on East
+  N! -> faceW #turn left
+  E if E_ -> faceE #turn right
+  E! N_ -> N #keep going
+}
+```
+Also Renata's ITR syntax:
+`s0 < >v^! <_ -> s1`
