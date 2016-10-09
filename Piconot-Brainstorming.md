@@ -53,5 +53,11 @@ faceN { #hand on East
   E! N_ -> N #keep going
 }
 ```
-Also Renata's ITR syntax:
+Also Renata and Michael's ITR syntax:
 `s0 < >v^! <_ -> s1`
+
+Concerns for when we catch errors:
+| Runtime | Compile |
+| Self contradicting Rule | "Already handled by rule X" |
+| Invalid movement (change?) | Self conflicting (e.g. `WE! E_`) |
+Does incorporating direction for user use mean new functionality?
