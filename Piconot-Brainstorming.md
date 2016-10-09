@@ -58,6 +58,6 @@ Also Renata and Michael's ITR syntax:
 
 Concerns for when we catch errors:
 | Runtime | Compile |
-| Self contradicting Rule | "Already handled by rule X" |
+| Crash (into a wall) Rule (e.g. `WE! -> E`) | "Already handled by rule X" |
 | Invalid movement (change?) | Self conflicting (e.g. `WE! E_`) |
 Does incorporating direction for user use mean new functionality?
