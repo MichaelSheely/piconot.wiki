@@ -3,7 +3,7 @@ Allow user to choose between
 Go until, more control flow
 If we keep states, let them have names
 
-$i^{th}$
+$$i^{th}$$
 
 Do we want to limit solutions of what is easy to just the empty room and maze and make other things difficult 
 
